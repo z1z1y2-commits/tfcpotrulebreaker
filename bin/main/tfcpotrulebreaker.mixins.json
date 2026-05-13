@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.tfcpotrulebreaker.mixin",
+  "plugin": "com.tfcpotrulebreaker.mixin.TFCPotRuleBreakerMixinPlugin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "PotRecipeAccessor",
+    "PotRecipeMixin",
+    "SimplePotRecipeAccessor",
+    "SimplePotRecipeMixin",
+    "SizedFluidIngredientAccessor",
+    "SizedIngredientAccessor",
+    "VatRecipeMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

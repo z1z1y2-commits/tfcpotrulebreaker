@@ -1,0 +1,8 @@
+.gradle/
+build/
+run/
+run-data/
+tmp_*/
+Dump.*
+*smoke*.log
+src/generated/resources/.cache/
